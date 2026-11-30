@@ -112,17 +112,18 @@ export const projects: Project[] = [
     category: "E-commerce",
     url: "https://www.ivyhold.co.za/",
     domain: "ivyhold.co.za",
-    about: "Ivy & Hold is a South African brand selling vegan leather handbags.",
+    about: "Ivy & Hold is a South African brand of genuine buffalo leather handbags.",
     built:
-      "We designed and built a custom storefront that feels premium on a phone, connected to Shopify for products and stock, with Yoco payments at checkout.",
-    scope: ["Storefront design & build", "Shopify integration", "Yoco checkout", "Customer reviews with photos", "SEO & Meta Pixel setup"],
-    stack: "React · Shopify · Supabase · Vercel",
+      "We redesigned the store around the leather: a dark, spotlit opening where scrolling moves the camera over the lead bag, numbered collections, and a browse-only launch mode while the new range gets ready. Products and stock run on Shopify.",
+    scope: ["Storefront redesign & build", "Scroll-driven spotlight hero", "Shopify integration", "Browse-only launch mode", "Lookbook", "SEO setup"],
+    stack: "React · TanStack Start · Shopify · Vercel",
     screens: [
       { src: "/work/ivy-home.webp", alt: "Ivy & Hold home page on a phone" },
       { src: "/work/ivy-product.webp", alt: "Ivy & Hold product page with add to bag button" },
       { src: "/work/ivy-picks.webp", alt: "Ivy & Hold product picks section" },
     ],
-    colors: { bg: "#efe7dc", ink: "#2c2a25", accent: "#5b6b4a" },
+    // The redesign's dark spotlight background with its caramel leather accent.
+    colors: { bg: "#120e0b", ink: "#f4efe6", accent: "#c79a5e" },
   },
   {
     title: "JJS Business Solutions",
