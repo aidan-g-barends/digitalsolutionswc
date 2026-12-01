@@ -114,13 +114,13 @@ export const projects: Project[] = [
     domain: "ivyhold.co.za",
     about: "Ivy & Hold is a South African brand of genuine buffalo leather handbags.",
     built:
-      "We redesigned the store around the leather: a dark, spotlit opening where scrolling moves the camera over the lead bag, numbered collections, and a browse-only launch mode while the new range gets ready. Products and stock run on Shopify.",
-    scope: ["Storefront redesign & build", "Scroll-driven spotlight hero", "Shopify integration", "Browse-only launch mode", "Lookbook", "SEO setup"],
+      "We redesigned the store around the leather: a dark, spotlit opening where scrolling moves the camera over the lead bag, numbered collections, and a build-your-own bundle deal with a live countdown. Products and stock run on Shopify.",
+    scope: ["Storefront redesign & build", "Scroll-driven spotlight hero", "Shopify integration", "Bundle deals & countdown", "Lookbook", "SEO setup"],
     stack: "React · TanStack Start · Shopify · Vercel",
     screens: [
-      { src: "/work/ivy-home.webp", alt: "Ivy & Hold home page on a phone" },
-      { src: "/work/ivy-product.webp", alt: "Ivy & Hold product page with add to bag button" },
-      { src: "/work/ivy-picks.webp", alt: "Ivy & Hold product picks section" },
+      { src: "/work/ivy-home.webp", alt: "Ivy & Hold home page: the Chestnut Flap Tote in a spotlight" },
+      { src: "/work/ivy-product.webp", alt: "Ivy & Hold Chestnut Flap Tote product page" },
+      { src: "/work/ivy-picks.webp", alt: "Ivy & Hold totes collection: Made to carry more" },
     ],
     // The redesign's dark spotlight background with its caramel leather accent.
     colors: { bg: "#120e0b", ink: "#f4efe6", accent: "#c79a5e" },
