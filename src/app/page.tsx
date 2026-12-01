@@ -2,6 +2,7 @@ import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Work from "@/components/Work";
 import SketchToSite from "@/components/SketchToSite";
+import IvyFilm from "@/components/IvyFilm";
 import Services from "@/components/Services";
 import About from "@/components/About";
 import Process from "@/components/Process";
@@ -25,6 +26,7 @@ export default function Home() {
       <main id="main">
         <Hero />
         <Work />
+        <IvyFilm />
         <SketchToSite />
         <Services />
         <Pricing />
