@@ -8,9 +8,10 @@
    (Names are semantic: "paper" is the background, "ink" is the text.)
    ───────────────────────────────────────────────────────────── */
 @theme {
-  --color-paper: #07080a;
-  --color-paper-2: #0c0e11;
-  --color-paper-3: #12151a;
+  /* Deep navy, matching the business card. */
+  --color-paper: #0a0d1a;
+  --color-paper-2: #0e1222;
+  --color-paper-3: #141a30;
   --color-ink: #eeece6;
   --color-ink-2: #15181c;
   --color-soft: #a7abb3;
@@ -19,7 +20,7 @@
   --color-line-dark: rgb(255 255 255 / 0.09);
   --color-line-strong: rgb(255 255 255 / 0.18);
   --color-signal: #4f6dff;
-  --color-signal-hi: #6a84ff;
+  --color-signal-hi: #6f88ff;
   --color-danger: #fca5a5;
   --color-ok: #2f9e5b;
 
