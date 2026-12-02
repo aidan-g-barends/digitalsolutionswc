@@ -1,7 +1,7 @@
 "use client";
 
 import { Moon, Sun } from "lucide-react";
-import { useEffect, useRef, useSyncExternalStore } from "react";
+import { useRef, useSyncExternalStore } from "react";
 
 type Theme = "light" | "dark";
 
@@ -30,17 +30,6 @@ export default function ThemeToggle({ className = "" }: { className?: string }) 
   const theme = useSyncExternalStore<Theme | null>(subscribe, currentTheme, () => null);
   const ref = useRef<HTMLButtonElement>(null);
 
-  useEffect(() => {
-    // No saved choice yet? Keep following the device if it switches (e.g. sunset auto-dark).
-    const mq = matchMedia("(prefers-color-scheme: light)");
-    const onChange = () => {
-      if (localStorage.getItem("theme")) return;
-      const t: Theme = mq.matches ? "light" : "dark";
-      apply(t);
-    };
-    mq.addEventListener("change", onChange);
-    return () => mq.removeEventListener("change", onChange);
-  }, []);
 
   function toggle() {
     const next: Theme = currentTheme() === "dark" ? "light" : "dark";

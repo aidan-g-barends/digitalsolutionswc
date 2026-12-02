@@ -45,7 +45,8 @@ export const viewport: Viewport = {
 
 // Runs before the page paints: picks the saved theme, or the device's theme on a first visit.
 // Without this, light-mode visitors would see a dark flash on every page load.
-const themeScript = `(function(){try{var t=localStorage.getItem("theme");if(t!=="light"&&t!=="dark"){t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"}document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme="dark"}})()`;
+// Navy (dark) is the brand look, so everyone starts there; light mode only if the visitor picked it.
+const themeScript = `(function(){try{var t=localStorage.getItem("theme");if(t!=="light"&&t!=="dark"){t="dark"}document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme="dark"}})()`;
 
 // Structured data so Google understands this is a web design business.
 const jsonLd = {
