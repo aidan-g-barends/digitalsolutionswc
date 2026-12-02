@@ -15,6 +15,12 @@ export const ease = [0.16, 1, 0.3, 1] as const;
 export function Logo() {
   return (
     <a href="#top" className="group inline-flex shrink-0 items-center gap-2 whitespace-nowrap" aria-label={`${site.name}, back to top`}>
+      {/* The kite mark from the business card: a diamond kite with a little tail. */}
+      <svg aria-hidden viewBox="0 0 34 44" className="h-[1.35rem] w-auto shrink-0 text-signal-hi sm:h-[1.5rem]" fill="none">
+        <path d="M17 2 L31 17 L17 33 L3 17 Z" stroke="currentColor" strokeWidth="2.4" strokeLinejoin="round" />
+        <path d="M17 2 L17 33 M3 17 L31 17" stroke="currentColor" strokeWidth="1.2" opacity="0.55" />
+        <path d="M17 33 C 15 36, 19 38, 17 42" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+      </svg>
       <span className="display text-[1.2rem] leading-none tracking-[-0.01em] sm:text-[1.35rem]">Kite <span className="text-signal">&amp;</span> Code</span>
       <span aria-hidden className="mt-[1px] h-[1.15rem] w-[7px] bg-signal group-hover:animate-caret" />
     </a>
